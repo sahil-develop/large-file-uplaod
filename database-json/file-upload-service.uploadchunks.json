@@ -1,0 +1,361 @@
+[{
+  "_id": {
+    "$oid": "6aac0adb8d10aa64d5fe619e"
+  },
+  "uploadId": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "chunkNumber": 0,
+  "size": 981904,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac08a48d10aa64d5fe619c/0.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:44:27.651Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:44:27.651Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0ae28d10aa64d5fe619f"
+  },
+  "uploadId": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "chunkNumber": 1,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac08a48d10aa64d5fe619c/1.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:44:34.774Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:44:34.774Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0afe8d10aa64d5fe61a0"
+  },
+  "uploadId": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "chunkNumber": 2,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac08a48d10aa64d5fe619c/2.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:45:02.989Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:45:02.989Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b078d10aa64d5fe61a1"
+  },
+  "uploadId": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "chunkNumber": 3,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac08a48d10aa64d5fe619c/3.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:45:11.885Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:45:11.885Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b0d8d10aa64d5fe61a2"
+  },
+  "uploadId": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "chunkNumber": 4,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac08a48d10aa64d5fe619c/4.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:45:17.804Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:45:17.804Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b608d10aa64d5fe61a4"
+  },
+  "uploadId": {
+    "$oid": "6aac0b538d10aa64d5fe61a3"
+  },
+  "chunkNumber": 0,
+  "size": 981904,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0b538d10aa64d5fe61a3/0.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:46:40.627Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:46:40.627Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b658d10aa64d5fe61a5"
+  },
+  "uploadId": {
+    "$oid": "6aac0b538d10aa64d5fe61a3"
+  },
+  "chunkNumber": 2,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0b538d10aa64d5fe61a3/2.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:46:45.334Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:46:45.334Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0d858d10aa64d5fe61ad"
+  },
+  "uploadId": {
+    "$oid": "6aac0d7a8d10aa64d5fe61ac"
+  },
+  "chunkNumber": 0,
+  "size": 981904,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0d7a8d10aa64d5fe61ac/0.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:55:49.701Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:55:49.701Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0d9a8d10aa64d5fe61ae"
+  },
+  "uploadId": {
+    "$oid": "6aac0d7a8d10aa64d5fe61ac"
+  },
+  "chunkNumber": 1,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0d7a8d10aa64d5fe61ac/1.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:56:10.626Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:56:10.626Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0da18d10aa64d5fe61af"
+  },
+  "uploadId": {
+    "$oid": "6aac0d7a8d10aa64d5fe61ac"
+  },
+  "chunkNumber": 2,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0d7a8d10aa64d5fe61ac/2.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:56:17.253Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:56:17.253Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0da68d10aa64d5fe61b0"
+  },
+  "uploadId": {
+    "$oid": "6aac0d7a8d10aa64d5fe61ac"
+  },
+  "chunkNumber": 3,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0d7a8d10aa64d5fe61ac/3.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T15:56:22.862Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:56:22.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f348d10aa64d5fe61b2"
+  },
+  "uploadId": {
+    "$oid": "6aac0f158d10aa64d5fe61b1"
+  },
+  "chunkNumber": 0,
+  "size": 981904,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f158d10aa64d5fe61b1/0.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:00.074Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:00.074Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f3c8d10aa64d5fe61b3"
+  },
+  "uploadId": {
+    "$oid": "6aac0f158d10aa64d5fe61b1"
+  },
+  "chunkNumber": 1,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f158d10aa64d5fe61b1/1.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:08.061Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:08.061Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f448d10aa64d5fe61b4"
+  },
+  "uploadId": {
+    "$oid": "6aac0f158d10aa64d5fe61b1"
+  },
+  "chunkNumber": 2,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f158d10aa64d5fe61b1/2.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:16.423Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:16.423Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f4d8d10aa64d5fe61b5"
+  },
+  "uploadId": {
+    "$oid": "6aac0f158d10aa64d5fe61b1"
+  },
+  "chunkNumber": 3,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f158d10aa64d5fe61b1/3.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:25.582Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:25.582Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f658d10aa64d5fe61b7"
+  },
+  "uploadId": {
+    "$oid": "6aac0f5a8d10aa64d5fe61b6"
+  },
+  "chunkNumber": 0,
+  "size": 981904,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f5a8d10aa64d5fe61b6/0.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:49.807Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:49.807Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f748d10aa64d5fe61b8"
+  },
+  "uploadId": {
+    "$oid": "6aac0f5a8d10aa64d5fe61b6"
+  },
+  "chunkNumber": 1,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f5a8d10aa64d5fe61b6/1.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:04:04.816Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:04:04.816Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f818d10aa64d5fe61b9"
+  },
+  "uploadId": {
+    "$oid": "6aac0f5a8d10aa64d5fe61b6"
+  },
+  "chunkNumber": 2,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f5a8d10aa64d5fe61b6/2.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:04:17.529Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:04:17.529Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f8e8d10aa64d5fe61ba"
+  },
+  "uploadId": {
+    "$oid": "6aac0f5a8d10aa64d5fe61b6"
+  },
+  "chunkNumber": 3,
+  "size": 1048576,
+  "path": "/home/sahil/redicalMind/storage/chunks/6aac0f5a8d10aa64d5fe61b6/3.part",
+  "status": "UPLOADED",
+  "createdAt": {
+    "$date": "2026-09-17T16:04:30.727Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:04:30.727Z"
+  },
+  "__v": 0
+}]

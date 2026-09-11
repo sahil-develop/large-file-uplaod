@@ -1,0 +1,127 @@
+[{
+  "_id": {
+    "$oid": "6aacd11d7720f74b31865e54"
+  },
+  "fileName": "1gb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789710616684-2b36004f-dfa6-4865-8bdf-4f6b0f59450c-1gb.csv",
+  "status": "FAILED",
+  "totalRows": 0,
+  "processedRows": 0,
+  "validRows": 0,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "progress": 0,
+  "createdAt": {
+    "$date": "2026-09-18T05:50:21.064Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:00:03.759Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacd145a3c96233bb29e84a"
+  },
+  "fileName": "1gb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789710655822-cbbc7339-78e6-45cf-8e5b-1def86588c74-1gb.csv",
+  "status": "FAILED",
+  "totalRows": 0,
+  "processedRows": 0,
+  "validRows": 0,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "progress": 0,
+  "createdAt": {
+    "$date": "2026-09-18T05:51:01.510Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:03:13.552Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacd3f4f95d8e20e8359340"
+  },
+  "fileName": "1gb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789711339801-ce7ada1c-9b58-49d8-8d37-231b9c60554c-1gb.csv",
+  "status": "FAILED",
+  "totalRows": 0,
+  "processedRows": 0,
+  "validRows": 0,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "progress": 0,
+  "createdAt": {
+    "$date": "2026-09-18T06:02:28.243Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:30:51.317Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacda8d0e268198542001f3"
+  },
+  "fileName": "1gb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789713029271-f6ceadf5-bc0a-42c5-9ac2-79f683ad8f9b-1gb.csv",
+  "status": "PROCESSING",
+  "totalRows": 0,
+  "processedRows": 0,
+  "validRows": 0,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "progress": 0,
+  "createdAt": {
+    "$date": "2026-09-18T06:30:37.299Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:30:37.337Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacdd4ec56bd339c9340b49"
+  },
+  "fileName": "1gb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789713733855-8a16c564-14c0-4f8d-a337-59d865edb917-1gb.csv",
+  "status": "PROCESSING",
+  "totalRows": 0,
+  "processedRows": 0,
+  "validRows": 0,
+  "invalidRows": 0,
+  "duplicateRows": 0,
+  "progress": 0,
+  "createdAt": {
+    "$date": "2026-09-18T06:42:22.276Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:42:22.308Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacdf8596528d1460f08a41"
+  },
+  "fileName": "sample-250mb.csv",
+  "filePath": "/home/sahil/redicalMind/storage/files/1789714307721-a5833c3e-2740-4006-925f-9fe3fd7625a0-sample-250mb.csv",
+  "status": "COMPLETED",
+  "totalRows": 3598250,
+  "processedRows": 3598250,
+  "validRows": 0,
+  "invalidRows": 3598250,
+  "duplicateRows": 0,
+  "progress": 100,
+  "createdAt": {
+    "$date": "2026-09-18T06:51:49.375Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T06:53:04.055Z"
+  },
+  "__v": 0,
+  "errorFilePath": "/home/sahil/redicalMind/storage/errors/6aacdf8596528d1460f08a41-errors.csv"
+}]

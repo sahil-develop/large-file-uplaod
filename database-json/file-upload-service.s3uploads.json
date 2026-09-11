@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6aacf3b968c98ae1536cc0eb"
+  },
+  "s3UploadId": "-OUatBkFhVFQN9rvcM4aSNIEsSWTGI16SB8IR0_466vwZapme1zBkgHhm_Ibd83hMPtaSalBrvso-xgLT4mCuUJ1xsimyhGhvpljKtYB8SGDFN8M7Mz8VYegnWQzSFNc",
+  "key": "uploads/1789719481850-abbab67c-1729-46cb-9976-37d118040980-small-test-file-aws.mp4",
+  "fileName": "small-test-file-aws.mp4",
+  "fileSize": 5176208,
+  "contentType": "video",
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-18T08:18:01.944Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T08:18:01.944Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aacf9bf68c98ae1536cc0ec"
+  },
+  "s3UploadId": "Pw2DrxclhaybJHEdEoUzJQpR-NdLncylnm22DynqiLDlu-63S9DadFbNk5iXWb1qNd6XgBV6niPBoQ-8gbzkeRp73H3lkKYYJECBiqDPf9yn807icS5ATf3n_h9t7QtX",
+  "key": "uploads/1789721023301-7b5d02b2-4ffa-4aa1-b7b8-059d92302728-testfile.MOV",
+  "fileName": "testfile.MOV",
+  "fileSize": 2301048341,
+  "contentType": "video/quicktime",
+  "status": "COMPLETED",
+  "createdAt": {
+    "$date": "2026-09-18T08:43:43.329Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-18T08:46:21.812Z"
+  },
+  "__v": 0
+}]

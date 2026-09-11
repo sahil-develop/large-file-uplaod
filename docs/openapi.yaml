@@ -1,0 +1,390 @@
+openapi: 3.0.0
+info:
+  title: Node.js Large File Upload API
+  version: 1.0.0
+  description: API documentation for large file uploads, resumable chunked uploads, AWS S3 multipart, and large CSV background processing.
+servers:
+  - url: http://localhost:3000
+    description: Local Development Server
+
+paths:
+  # ==========================================
+  # MODULE 1: BASIC LARGE FILE UPLOAD
+  # ==========================================
+  /files/upload:
+    post:
+      tags:
+        - Basic Uploads
+      summary: Upload a large file (Streaming)
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '201':
+          description: File uploaded successfully
+
+  /files/{id}/status:
+    get:
+      tags:
+        - Basic Uploads
+      summary: Get file status
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Status retrieved
+
+  /files/{id}:
+    get:
+      tags:
+        - Basic Uploads
+      summary: Get file metadata
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Metadata retrieved
+
+  /files/{id}/download:
+    get:
+      tags:
+        - Basic Uploads
+      summary: Download the file
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: File download stream
+
+  /files/{id}:
+    delete:
+      tags:
+        - Basic Uploads
+      summary: Delete a file
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: File deleted successfully
+
+  # ==========================================
+  # MODULE 2: RESUMABLE CHUNKED UPLOAD
+  # ==========================================
+  /uploads/initiate:
+    post:
+      tags:
+        - Chunked Uploads
+      summary: Initiate a chunked upload
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                fileName:
+                  type: string
+                fileSize:
+                  type: number
+                contentType:
+                  type: string
+                chunkSize:
+                  type: number
+      responses:
+        '201':
+          description: Upload initiated
+
+  /uploads/{uploadId}/chunk:
+    post:
+      tags:
+        - Chunked Uploads
+      summary: Upload a file chunk
+      parameters:
+        - in: path
+          name: uploadId
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                chunkNumber:
+                  type: integer
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '200':
+          description: Chunk uploaded successfully
+
+  /uploads/{uploadId}/status:
+    get:
+      tags:
+        - Chunked Uploads
+      summary: Get chunked upload status
+      parameters:
+        - in: path
+          name: uploadId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Upload status retrieved
+
+  /uploads/{uploadId}/complete:
+    post:
+      tags:
+        - Chunked Uploads
+      summary: Complete chunked upload (assemble file)
+      parameters:
+        - in: path
+          name: uploadId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: File assembled successfully
+
+  /uploads/{uploadId}:
+    delete:
+      tags:
+        - Chunked Uploads
+      summary: Delete a chunked upload
+      parameters:
+        - in: path
+          name: uploadId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Upload deleted successfully
+
+  # ==========================================
+  # MODULE 3: AWS S3 MULTIPART UPLOAD
+  # ==========================================
+  /s3/uploads/initiate:
+    post:
+      tags:
+        - S3 Uploads
+      summary: Initiate S3 multipart upload
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                fileName:
+                  type: string
+                fileSize:
+                  type: number
+                contentType:
+                  type: string
+      responses:
+        '201':
+          description: Upload initiated
+
+  /s3/uploads/{id}/presigned-url:
+    post:
+      tags:
+        - S3 Uploads
+      summary: Get a presigned URL for a specific part
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                partNumber:
+                  type: integer
+      responses:
+        '200':
+          description: Presigned URL generated
+
+  /s3/uploads/{id}/complete:
+    post:
+      tags:
+        - S3 Uploads
+      summary: Complete S3 multipart upload
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                parts:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      partNumber:
+                        type: integer
+                      etag:
+                        type: string
+      responses:
+        '200':
+          description: Multipart upload completed
+
+  /s3/uploads/{id}/status:
+    get:
+      tags:
+        - S3 Uploads
+      summary: Get S3 upload status
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Status retrieved
+
+  /s3/uploads/{id}/download-url:
+    get:
+      tags:
+        - S3 Uploads
+      summary: Get S3 download URL
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Download URL generated
+
+  /s3/uploads/{id}:
+    delete:
+      tags:
+        - S3 Uploads
+      summary: Abort and delete an S3 upload
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Upload aborted and deleted
+
+  # ==========================================
+  # MODULE 4: CSV IMPORT
+  # ==========================================
+  /imports:
+    post:
+      tags:
+        - CSV Imports
+      summary: Upload CSV for processing
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '202':
+          description: Accepted and queued for background processing
+
+  /imports/{id}/status:
+    get:
+      tags:
+        - CSV Imports
+      summary: Get CSV import status and progress
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Status and progress retrieved
+
+  /imports/{id}/errors:
+    get:
+      tags:
+        - CSV Imports
+      summary: Download the error CSV file (invalid rows and duplicates)
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Download stream for the error CSV
+
+  /imports/{id}:
+    get:
+      tags:
+        - CSV Imports
+      summary: Get CSV import metadata
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Metadata retrieved
+          
+  /imports/{id}:
+    delete:
+      tags:
+        - CSV Imports
+      summary: Delete CSV import and stop processing
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Import deleted and cancelled

@@ -1,0 +1,218 @@
+[{
+  "_id": {
+    "$oid": "6aabff800e157c1ff3039705"
+  },
+  "fileName": "new",
+  "fileSize": 3,
+  "contentType": "video",
+  "chunkSize": 20,
+  "totalChunks": 1,
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-17T14:56:00.010Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T14:56:00.010Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac004c213e0c7cfc21d06f"
+  },
+  "fileName": "large-video.mp4",
+  "fileSize": 104857600,
+  "contentType": "video/mp4",
+  "chunkSize": 10485760,
+  "totalChunks": 10,
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-17T14:59:24.184Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T14:59:24.184Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac05dc1ba004fca9ebd043"
+  },
+  "fileName": "test 1",
+  "fileSize": 2,
+  "contentType": "video",
+  "chunkSize": 30,
+  "totalChunks": 1,
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-17T15:23:08.946Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:23:08.946Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac07148d10aa64d5fe619b"
+  },
+  "fileName": "test-3gb.bin",
+  "fileSize": 3221225472,
+  "contentType": "application/octet-stream",
+  "chunkSize": 10485760,
+  "totalChunks": 308,
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-17T15:28:20.869Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:28:20.869Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac08a48d10aa64d5fe619c"
+  },
+  "fileName": "testfile.MOV",
+  "fileSize": 2301048341,
+  "contentType": "video/quicktime",
+  "chunkSize": 10485760,
+  "totalChunks": 220,
+  "status": "UPLOADING",
+  "createdAt": {
+    "$date": "2026-09-17T15:35:00.203Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:44:27.654Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0a0e8d10aa64d5fe619d"
+  },
+  "fileName": "small-file-test.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "INITIATED",
+  "createdAt": {
+    "$date": "2026-09-17T15:41:02.494Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:41:02.494Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b538d10aa64d5fe61a3"
+  },
+  "fileName": "small-file-test.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "UPLOADING",
+  "createdAt": {
+    "$date": "2026-09-17T15:46:27.251Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:46:40.634Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0b868d10aa64d5fe61a6"
+  },
+  "fileName": "small-file-testnewonw.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "COMPLETED",
+  "createdAt": {
+    "$date": "2026-09-17T15:47:18.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:50:46.244Z"
+  },
+  "__v": 0,
+  "finalFilePath": "/home/sahil/redicalMind/storage/files/1789660246222-bdd80119-dec3-45f8-9f8a-a9a4963535dd-small-file-testnewonw.mp4"
+},
+{
+  "_id": {
+    "$oid": "6aac0d7a8d10aa64d5fe61ac"
+  },
+  "fileName": "small-file-tsasestnewonw.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "UPLOADING",
+  "createdAt": {
+    "$date": "2026-09-17T15:55:38.635Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T15:55:49.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f158d10aa64d5fe61b1"
+  },
+  "fileName": "small-file-tsasestnewonw.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "UPLOADING",
+  "createdAt": {
+    "$date": "2026-09-17T16:02:29.779Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:00.076Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac0f5a8d10aa64d5fe61b6"
+  },
+  "fileName": "small-file-tsasestnewonw.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "UPLOADING",
+  "createdAt": {
+    "$date": "2026-09-17T16:03:38.529Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:03:49.808Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aac10058d10aa64d5fe61bb"
+  },
+  "fileName": "small-file-tsasestnewonw.mp4",
+  "fileSize": 5176208,
+  "contentType": "video/mp4",
+  "chunkSize": 1048576,
+  "totalChunks": 5,
+  "status": "COMPLETED",
+  "createdAt": {
+    "$date": "2026-09-17T16:06:29.824Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T16:07:21.422Z"
+  },
+  "__v": 0,
+  "finalFilePath": "/home/sahil/redicalMind/storage/files/1789661241405-aeb05997-4960-4c3a-83a7-fe46a31bf8d0-small-file-tsasestnewonw.mp4"
+}]

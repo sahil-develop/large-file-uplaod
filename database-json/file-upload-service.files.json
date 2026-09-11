@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6aabf76470e34aca02738ef1"
+  },
+  "originalName": "test-3gb.bin",
+  "storedName": "1789654884585-c5594ed4-b953-4609-8c26-76a93f4880e6-test-3gb.bin",
+  "path": "/home/sahil/redicalMind/storage/files/1789654884585-c5594ed4-b953-4609-8c26-76a93f4880e6-test-3gb.bin",
+  "mimeType": "application/octet-stream",
+  "size": 3221225672,
+  "status": "UPLOADED",
+  "progress": {
+    "uploadedBytes": 3060170598,
+    "totalBytes": 3221225672,
+    "percentage": 95
+  },
+  "createdAt": {
+    "$date": "2026-09-17T14:21:24.615Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T14:21:44.227Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabf7dc0324aaaa67e8c232"
+  },
+  "originalName": "test-3gb.bin",
+  "storedName": "1789655004166-cc815f80-2628-44f9-9657-9cd266088ab8-test-3gb.bin",
+  "path": "/home/sahil/redicalMind/storage/files/1789655004166-cc815f80-2628-44f9-9657-9cd266088ab8-test-3gb.bin",
+  "mimeType": "application/octet-stream",
+  "size": 3221225672,
+  "status": "UPLOADED",
+  "progress": {
+    "uploadedBytes": 3060170598,
+    "totalBytes": 3221225672,
+    "percentage": 95
+  },
+  "createdAt": {
+    "$date": "2026-09-17T14:23:24.185Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T14:23:49.699Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aabfa5e0e157c1ff3039703"
+  },
+  "originalName": "test-3gb.bin",
+  "storedName": "1789655646641-fb34c89d-aff8-45f6-95fd-e8ca2f58b093-test-3gb.bin",
+  "path": "/home/sahil/redicalMind/storage/files/1789655646641-fb34c89d-aff8-45f6-95fd-e8ca2f58b093-test-3gb.bin",
+  "mimeType": "application/octet-stream",
+  "size": 3221225472,
+  "status": "UPLOADED",
+  "progress": {
+    "uploadedBytes": 3221225472,
+    "totalBytes": 3221225672,
+    "percentage": 100
+  },
+  "createdAt": {
+    "$date": "2026-09-17T14:34:06.651Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-17T14:34:29.862Z"
+  },
+  "__v": 0
+}]
